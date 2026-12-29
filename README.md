@@ -66,8 +66,7 @@ temperature from inside the enclosure.
 Tap a metric and the center CarPlay card becomes a live graph. The graph view
 keeps the surrounding motorcycle context visible, shows current value plus
 rolling min/max, and lets me reset either the graph window or a peak value.
-Thermal graphs get risk-color bands so heat reads as a pattern instead of just a
-number.
+Thermal graphs use colored risk bands to show how temperatures change over time.
 
 <p align="center">
   <img src="documentation/images/graph-ambient.png" alt="Ambient and Pi CPU graph in LIVI MotoCarPlay" width="30%" />
